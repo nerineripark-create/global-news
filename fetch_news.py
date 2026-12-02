@@ -1,5 +1,4 @@
-import os, json, time, urllib.parse, xml.etree.ElementTree as ET
-import urllib.request
+import os, json, time, requests, xml.etree.ElementTree as ET
 from google import genai
 
 MEDIA_SOURCES = {
@@ -28,15 +27,18 @@ MEDIA_SOURCES = {
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
 def get_google_news_rss(domain, lang, gl, limit=10):
-    q = urllib.parse.quote(f"site:{domain}")
-    ceid = urllib.parse.quote(f"{gl}:{lang}")
-    target_url = f"https://google.com{q}&hl={lang}&gl={gl}&ceid={ceid}"
-    
-    req = urllib.request.Request(target_url, headers={'User-Agent': 'Mozilla/5.0'})
+    url = "https://google.com"
+    params = {
+        "q": f"site:{domain}",
+        "hl": lang,
+        "gl": gl,
+        "ceid": f"{gl}:{lang}"
+    }
+    headers = {"User-Agent": "Mozilla/5.0"}
     try:
-        with urllib.request.urlopen(req, timeout=15) as res:
-            xml_data = res.read()
-        root = ET.fromstring(xml_data)
+        res = requests.get(url, params=params, headers=headers, timeout=15)
+        res.raise_for_status()
+        root = ET.fromstring(res.content)
         items = []
         for item in root.findall('.//item')[:limit]:
             raw_title = item.find('title').text if item.find('title') is not None else ""
@@ -74,7 +76,7 @@ def translate_country_news(pro_items, con_items, country):
         for i, it in enumerate(con_items):
             idx = p_len + i
             it["ko"] = ko_list[idx] if idx < len(ko_list) else it["orig"]
-    except Exception as e:
+    except Exception:
         for it in pro_items + con_items:
             it["ko"] = f"[번역대기] {it['orig']}"
     return pro_items, con_items
