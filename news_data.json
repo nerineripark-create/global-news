@@ -1,0 +1,86 @@
+{
+  "대한민국": {
+    "proMedia": "연합뉴스 (주류/공영)",
+    "conMedia": "한겨레 (진보/비판)",
+    "pro": [
+      {
+        "orig": "수집 오류: syntax error: line 1, column 0",
+        "url": "#",
+        "ko": "수집 오류: syntax error: line 1, column 0"
+      }
+    ],
+    "con": []
+  },
+  "미국": {
+    "proMedia": "NYT (진보/주류)",
+    "conMedia": "Fox News (보수/반대)",
+    "pro": [
+      {
+        "orig": "수집 오류: HTTP Error 403: Forbidden",
+        "url": "#",
+        "ko": "수집 오류: HTTP Error 403: Forbidden"
+      }
+    ],
+    "con": [
+      {
+        "orig": "수집 오류: not well-formed (invalid token): line 4, column 301",
+        "url": "#",
+        "ko": "수집 오류: not well-formed (invalid token): line 4, column 301"
+      }
+    ]
+  },
+  "일본": {
+    "proMedia": "NHK (공영)",
+    "conMedia": "아사히신문 (진보/비판)",
+    "pro": [
+      {
+        "orig": "수집 오류: <urlopen error [Errno -5] No address associated with hostname>",
+        "url": "#",
+        "ko": "수집 오류: <urlopen error [Errno -5] No address associated with hostname>"
+      }
+    ],
+    "con": [
+      {
+        "orig": "수집 오류: not well-formed (invalid token): line 9, column 42",
+        "url": "#",
+        "ko": "수집 오류: not well-formed (invalid token): line 9, column 42"
+      }
+    ]
+  },
+  "영국": {
+    "proMedia": "BBC (공영)",
+    "conMedia": "The Guardian (진보/비판)",
+    "pro": [
+      {
+        "orig": "수집 오류: not well-formed (invalid token): line 12, column 153685",
+        "url": "#",
+        "ko": "수집 오류: not well-formed (invalid token): line 12, column 153685"
+      }
+    ],
+    "con": [
+      {
+        "orig": "수집 오류: syntax error: line 1, column 0",
+        "url": "#",
+        "ko": "수집 오류: syntax error: line 1, column 0"
+      }
+    ]
+  },
+  "중국": {
+    "proMedia": "인민망 (관영)",
+    "conMedia": "자유아시아방송 (RFA 중문)",
+    "pro": [
+      {
+        "orig": "수집 오류: mismatched tag: line 37, column 2",
+        "url": "#",
+        "ko": "수집 오류: mismatched tag: line 37, column 2"
+      }
+    ],
+    "con": [
+      {
+        "orig": "수집 오류: not well-formed (invalid token): line 1, column 3073",
+        "url": "#",
+        "ko": "수집 오류: not well-formed (invalid token): line 1, column 3073"
+      }
+    ]
+  }
+}
