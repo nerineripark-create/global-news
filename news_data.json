@@ -4,16 +4,16 @@
     "conMedia": "한겨레 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'ko'",
         "url": "#",
-        "ko": "수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "수집 오류: nonnumeric port: 'ko'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'ko'",
         "url": "#",
-        "ko": "수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "수집 오류: nonnumeric port: 'ko'"
       }
     ]
   },
@@ -22,16 +22,16 @@
     "conMedia": "Fox News (보수/반대)",
     "pro": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ]
   },
@@ -40,16 +40,16 @@
     "conMedia": "아사히신문 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'ja'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'ja'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'ja'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'ja'"
       }
     ]
   },
@@ -58,16 +58,16 @@
     "conMedia": "The Guardian (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ]
   },
@@ -76,16 +76,16 @@
     "conMedia": "자유아시아방송 (RFA 중문)",
     "pro": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'zh-CN'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'zh-CN'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -2] Name or service not known>",
+        "orig": "수집 오류: nonnumeric port: 'rfa.org'",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: <urlopen error [Errno -2] Name or service not known>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'rfa.org'"
       }
     ]
   }
