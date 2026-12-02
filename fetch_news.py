@@ -1,4 +1,5 @@
-import os, json, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import os, json, time, urllib.parse, xml.etree.ElementTree as ET
+import urllib.request
 from google import genai
 
 MEDIA_SOURCES = {
@@ -27,14 +28,11 @@ MEDIA_SOURCES = {
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
 def get_google_news_rss(domain, lang, gl, limit=10):
-    params = urllib.parse.urlencode({
-        "q": f"site:{domain}",
-        "hl": lang,
-        "gl": gl,
-        "ceid": f"{gl}:{lang}"
-    })
-    url = "https" + "://://google.com?" + params
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    q = urllib.parse.quote(f"site:{domain}")
+    ceid = urllib.parse.quote(f"{gl}:{lang}")
+    target_url = f"https://google.com{q}&hl={lang}&gl={gl}&ceid={ceid}"
+    
+    req = urllib.request.Request(target_url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
         with urllib.request.urlopen(req, timeout=15) as res:
             xml_data = res.read()
