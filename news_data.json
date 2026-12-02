@@ -4,28 +4,34 @@
     "conMedia": "한겨레 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
+        "orig": "수집 오류: nonnumeric port: 'ko'",
         "url": "#",
-        "ko": "수집 오류: syntax error: line 1, column 0"
+        "ko": "수집 오류: nonnumeric port: 'ko'"
       }
     ],
-    "con": []
+    "con": [
+      {
+        "orig": "수집 오류: nonnumeric port: 'ko'",
+        "url": "#",
+        "ko": "수집 오류: nonnumeric port: 'ko'"
+      }
+    ]
   },
   "미국": {
     "proMedia": "NYT (진보/주류)",
     "conMedia": "Fox News (보수/반대)",
     "pro": [
       {
-        "orig": "수집 오류: HTTP Error 403: Forbidden",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "수집 오류: HTTP Error 403: Forbidden"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: not well-formed (invalid token): line 4, column 301",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "수집 오류: not well-formed (invalid token): line 4, column 301"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ]
   },
@@ -34,16 +40,16 @@
     "conMedia": "아사히신문 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: <urlopen error [Errno -5] No address associated with hostname>",
+        "orig": "수집 오류: nonnumeric port: 'ja'",
         "url": "#",
-        "ko": "수집 오류: <urlopen error [Errno -5] No address associated with hostname>"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'ja'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: not well-formed (invalid token): line 9, column 42",
+        "orig": "수집 오류: nonnumeric port: 'ja'",
         "url": "#",
-        "ko": "수집 오류: not well-formed (invalid token): line 9, column 42"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'ja'"
       }
     ]
   },
@@ -52,16 +58,16 @@
     "conMedia": "The Guardian (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: not well-formed (invalid token): line 12, column 153685",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "수집 오류: not well-formed (invalid token): line 12, column 153685"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
+        "orig": "수집 오류: nonnumeric port: 'en'",
         "url": "#",
-        "ko": "수집 오류: syntax error: line 1, column 0"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
       }
     ]
   },
@@ -70,16 +76,16 @@
     "conMedia": "자유아시아방송 (RFA 중문)",
     "pro": [
       {
-        "orig": "수집 오류: mismatched tag: line 37, column 2",
+        "orig": "수집 오류: nonnumeric port: 'zh-CN'",
         "url": "#",
-        "ko": "수집 오류: mismatched tag: line 37, column 2"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'zh-CN'"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: not well-formed (invalid token): line 1, column 3073",
+        "orig": "수집 오류: nonnumeric port: 'rfa.org'",
         "url": "#",
-        "ko": "수집 오류: not well-formed (invalid token): line 1, column 3073"
+        "ko": "[번역대기] 수집 오류: nonnumeric port: 'rfa.org'"
       }
     ]
   }
