@@ -3,99 +3,67 @@ from google import genai
 
 MEDIA_SOURCES = {
     "대한민국": {
-        "proMedia": "연합뉴스 (주류/공영)", "proDomain": "yna.co.kr", "mkt": "ko-KR",
-        "conMedia": "한겨레 (진보/비판)", "conDomain": "hani.co.kr"
+        "proMedia": "연합뉴스 (주류/공영)", "proRss": "https://yna.co.kr",
+        "conMedia": "한겨레 (진보/비판)", "conRss": "https://hani.co.kr"
     },
     "미국": {
-        "proMedia": "NYT (진보/주류)", "proDomain": "nytimes.com", "mkt": "en-US",
-        "conMedia": "Fox News (보수/반대)", "conDomain": "foxnews.com"
+        "proMedia": "NYT (진보/주류)", "proRss": "https://nytimes.com",
+        "conMedia": "Fox News (보수/반대)", "conRss": "https://foxnews.com"
     },
     "일본": {
-        "proMedia": "NHK (공영)", "proDomain": "nhk.or.jp", "mkt": "ja-JP",
-        "conMedia": "아사히신문 (진보/비판)", "conDomain": "asahi.com"
+        "proMedia": "NHK (공영)", "proRss": "https://nhk.or.jp",
+        "conMedia": "아사히신문 (진보/비판)", "conRss": "https://asahi.com"
     },
     "영국": {
-        "proMedia": "BBC (공영)", "proDomain": "bbc.com", "mkt": "en-GB",
-        "conMedia": "The Guardian (진보/비판)", "conDomain": "theguardian.com"
+        "proMedia": "BBC (공영)", "proRss": "https://bbci.co.uk",
+        "conMedia": "The Guardian (진보/비판)", "conRss": "https://theguardian.com"
     },
     "중국": {
-        "proMedia": "인민망 (관영)", "proDomain": "people.com.cn", "mkt": "zh-CN",
-        "conMedia": "자유아시아방송 (RFA 중문)", "conDomain": "rfa.org/mandarin"
+        "proMedia": "신화망 (관영)", "proRss": "http://xinhuanet.com",
+        "conMedia": "RFA 자유아시아방송", "conRss": "https://rfa.org"
     }
 }
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
-def get_bing_news_rss(domain, mkt, limit=10):
-    url = "https://bing.com"
-    params = {
-        "q": f"site:{domain}",
-        "format": "rss",
-        "mkt": mkt
-    }
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
+def get_rss(url, limit=10):
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     try:
-        res = requests.get(url, params=params, headers=headers, timeout=15)
-        res.raise_for_status()
+        res = requests.get(url, headers=headers, timeout=15)
         root = ET.fromstring(res.content)
         items = []
-        for item in root.findall('.//item')[:limit]:
-            title_el = item.find('title')
-            link_el = item.find('link')
-            if title_el is not None and title_el.text and link_el is not None and link_el.text:
-                items.append({"orig": title_el.text.strip(), "url": link_el.text.strip()})
-        if not items:
-            return [{"orig": f"검색된 기사가 없습니다 ({domain})", "url": "#"}]
-        return items
+        # 일반 RSS(item)와 RDF 형식 모두 지원
+        nodes = root.findall('.//item') or root.findall('.//{http://purl.org}item')
+        for item in nodes[:limit]:
+            t = item.find('title') if item.find('title') is not None else item.find('{http://purl.org}title')
+            l = item.find('link') if item.find('link') is not None else item.find('{http://purl.org}link')
+            if t is not None and t.text and l is not None and l.text:
+                items.append({"orig": t.text.strip(), "url": l.text.strip()})
+        return items if items else [{"orig": "기사 없음", "url": "#"}]
     except Exception as e:
-        return [{"orig": f"수집 오류: {str(e)}", "url": "#"}]
+        return [{"orig": f"오류: {str(e)}", "url": "#"}]
 
-def translate_country_news(pro_items, con_items, country):
+def translate_all(pro, con, country):
     if country == "대한민국":
-        for it in pro_items + con_items:
-            it["ko"] = it["orig"]
-        return pro_items, con_items
-
-    all_titles = [it["orig"] for it in pro_items] + [it["orig"] for it in con_items]
-    if not all_titles:
-        return pro_items, con_items
-
-    prompt = (
-        f"다음 {country} 뉴스 헤드라인 {len(all_titles)}개를 자연스러운 한국어 뉴스 제목으로 번역해 "
-        f"반드시 동일한 개수의 JSON 문자열 배열로만 반환해줘. 다른 설명은 쓰지 마:\n"
-        f"{json.dumps(all_titles, ensure_ascii=False)}"
-    )
+        for x in pro + con: x["ko"] = x["orig"]
+        return pro, con
+    titles = [x["orig"] for x in pro + con]
+    prompt = f"{country} 뉴스 제목 {len(titles)}개를 자연스러운 한국어 헤드라인으로 번역해 JSON 배열로만 답해줘:\n{json.dumps(titles, ensure_ascii=False)}"
     try:
         res = client.models.generate_content(model="gemini-2.5-flash-lite", contents=prompt)
-        text = res.text.strip().removeprefix("```json").removesuffix("```").strip()
-        ko_list = json.loads(text)
-        
-        p_len = len(pro_items)
-        for i, it in enumerate(pro_items):
-            it["ko"] = ko_list[i] if i < len(ko_list) else it["orig"]
-        for i, it in enumerate(con_items):
-            idx = p_len + i
-            it["ko"] = ko_list[idx] if idx < len(ko_list) else it["orig"]
-    except Exception:
-        for it in pro_items + con_items:
-            it["ko"] = f"[번역대기] {it['orig']}"
-    return pro_items, con_items
+        txt = res.text.strip().removeprefix("```json").removesuffix("```").strip()
+        ko = json.loads(txt)
+        for i, x in enumerate(pro): x["ko"] = ko[i] if i < len(ko) else x["orig"]
+        for i, x in enumerate(con): x["ko"] = ko[len(pro)+i] if len(pro)+i < len(ko) else x["orig"]
+    except:
+        for x in pro + con: x["ko"] = f"[번역대기] {x['orig']}"
+    return pro, con
 
 result = {}
-for country, info in MEDIA_SOURCES.items():
-    pro_raw = get_bing_news_rss(info["proDomain"], info["mkt"])
-    con_raw = get_bing_news_rss(info["conDomain"], info["mkt"])
-    pro_done, con_done = translate_country_news(pro_raw, con_raw, country)
-    result[country] = {
-        "proMedia": info["proMedia"],
-        "conMedia": info["conMedia"],
-        "pro": pro_done,
-        "con": con_done
-    }
-    if country != "대한민국":
-        time.sleep(8)
+for c, info in MEDIA_SOURCES.items():
+    p, cn = translate_all(get_rss(info["proRss"]), get_rss(info["conRss"]), c)
+    result[c] = {"proMedia": info["proMedia"], "conMedia": info["conMedia"], "pro": p, "con": cn}
+    if c != "대한민국": time.sleep(10)
 
 with open("news_data.json", "w", encoding="utf-8") as f:
     json.dump(result, f, ensure_ascii=False, indent=2)
