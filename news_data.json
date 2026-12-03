@@ -4,16 +4,16 @@
     "conMedia": "한겨레 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: nonnumeric port: 'ko'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "수집 오류: nonnumeric port: 'ko'"
+        "ko": "수집 오류: syntax error: line 1, column 0"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: nonnumeric port: 'ko'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "수집 오류: nonnumeric port: 'ko'"
+        "ko": "수집 오류: syntax error: line 1, column 0"
       }
     ]
   },
@@ -22,16 +22,16 @@
     "conMedia": "Fox News (보수/반대)",
     "pro": [
       {
-        "orig": "수집 오류: nonnumeric port: 'en'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: nonnumeric port: 'en'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ]
   },
@@ -40,16 +40,16 @@
     "conMedia": "아사히신문 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: nonnumeric port: 'ja'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'ja'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: nonnumeric port: 'ja'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'ja'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ]
   },
@@ -58,16 +58,16 @@
     "conMedia": "The Guardian (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: nonnumeric port: 'en'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: nonnumeric port: 'en'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'en'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ]
   },
@@ -76,16 +76,16 @@
     "conMedia": "자유아시아방송 (RFA 중문)",
     "pro": [
       {
-        "orig": "수집 오류: nonnumeric port: 'zh-CN'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'zh-CN'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: nonnumeric port: 'rfa.org'",
+        "orig": "수집 오류: syntax error: line 1, column 0",
         "url": "#",
-        "ko": "[번역대기] 수집 오류: nonnumeric port: 'rfa.org'"
+        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
       }
     ]
   }
