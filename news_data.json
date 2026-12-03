@@ -4,16 +4,106 @@
     "conMedia": "한겨레 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "수집 오류: syntax error: line 1, column 0"
+        "orig": "Coronavirus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coronavirus",
+        "ko": "Coronavirus - Wikipedia"
+      },
+      {
+        "orig": "Coronavirus - World Health Organization (WHO)",
+        "url": "https://www.who.int/health-topics/coronavirus",
+        "ko": "Coronavirus - World Health Organization (WHO)"
+      },
+      {
+        "orig": "코로나바이러스감염증-19 - 나무위키",
+        "url": "https://namu.wiki/w/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EA%B0%90%EC%97%BC%EC%A6%9D-19",
+        "ko": "코로나바이러스감염증-19 - 나무위키"
+      },
+      {
+        "orig": "코로나바이러스 - 나무위키",
+        "url": "https://namu.wiki/w/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4",
+        "ko": "코로나바이러스 - 나무위키"
+      },
+      {
+        "orig": "Coronavirus Disease 2019 (COVID-19) | Covid | CDC",
+        "url": "https://www.cdc.gov/covid/index.html",
+        "ko": "Coronavirus Disease 2019 (COVID-19) | Covid | CDC"
+      },
+      {
+        "orig": "COVID-19 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/COVID-19",
+        "ko": "COVID-19 - Wikipedia"
+      },
+      {
+        "orig": "코로나바이러스감염증-19 - 위키백과, 우리 모두의 백과사전",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EA%B0%90%EC%97%BC%EC%A6%9D-19",
+        "ko": "코로나바이러스감염증-19 - 위키백과, 우리 모두의 백과사전"
+      },
+      {
+        "orig": "코로나바이러스 - 위키백과, 우리 모두의 백과사전",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4",
+        "ko": "코로나바이러스 - 위키백과, 우리 모두의 백과사전"
+      },
+      {
+        "orig": "코로나-19 (COVID-19) | 질환백과 | 의료정보 - 서울아산병원",
+        "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=33922",
+        "ko": "코로나-19 (COVID-19) | 질환백과 | 의료정보 - 서울아산병원"
+      },
+      {
+        "orig": "Coronavirus disease (COVID-19)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-%28covid-19%29",
+        "ko": "Coronavirus disease (COVID-19)"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "수집 오류: syntax error: line 1, column 0"
+        "orig": "Coronavirus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coronavirus",
+        "ko": "Coronavirus - Wikipedia"
+      },
+      {
+        "orig": "Coronavirus - World Health Organization (WHO)",
+        "url": "https://www.who.int/health-topics/coronavirus",
+        "ko": "Coronavirus - World Health Organization (WHO)"
+      },
+      {
+        "orig": "코로나바이러스감염증-19 - 나무위키",
+        "url": "https://namu.wiki/w/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EA%B0%90%EC%97%BC%EC%A6%9D-19",
+        "ko": "코로나바이러스감염증-19 - 나무위키"
+      },
+      {
+        "orig": "코로나바이러스 - 나무위키",
+        "url": "https://namu.wiki/w/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4",
+        "ko": "코로나바이러스 - 나무위키"
+      },
+      {
+        "orig": "COVID-19 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/COVID-19",
+        "ko": "COVID-19 - Wikipedia"
+      },
+      {
+        "orig": "코로나바이러스감염증-19 - 위키백과, 우리 모두의 백과사전",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EA%B0%90%EC%97%BC%EC%A6%9D-19",
+        "ko": "코로나바이러스감염증-19 - 위키백과, 우리 모두의 백과사전"
+      },
+      {
+        "orig": "Coronavirus Disease 2019 (COVID-19) | Covid | CDC",
+        "url": "https://www.cdc.gov/covid/index.html",
+        "ko": "Coronavirus Disease 2019 (COVID-19) | Covid | CDC"
+      },
+      {
+        "orig": "코로나바이러스 - 위키백과, 우리 모두의 백과사전",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%A1%9C%EB%82%98%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4",
+        "ko": "코로나바이러스 - 위키백과, 우리 모두의 백과사전"
+      },
+      {
+        "orig": "코로나-19 (COVID-19) | 질환백과 | 의료정보 - 서울아산병원",
+        "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=33922",
+        "ko": "코로나-19 (COVID-19) | 질환백과 | 의료정보 - 서울아산병원"
+      },
+      {
+        "orig": "Coronavirus disease (COVID-19)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-%28covid-19%29",
+        "ko": "Coronavirus disease (COVID-19)"
       }
     ]
   },
@@ -22,16 +112,106 @@
     "conMedia": "Fox News (보수/반대)",
     "pro": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
+        "orig": "What infections can affect pregnancy? | NICHD - NICHD - Eunice Kennedy ...",
+        "url": "https://www.nichd.nih.gov/health/topics/pregnancy/conditioninfo/infections",
+        "ko": "[번역대기] What infections can affect pregnancy? | NICHD - NICHD - Eunice Kennedy ..."
+      },
+      {
+        "orig": "Sexually Transmitted Diseases (STDs) - NICHD - Eunice Kennedy Shriver ...",
+        "url": "https://www.nichd.nih.gov/health/topics/stds",
+        "ko": "[번역대기] Sexually Transmitted Diseases (STDs) - NICHD - Eunice Kennedy Shriver ..."
+      },
+      {
+        "orig": "Sexually Transmitted Diseases (STDs) Resources - NICHD",
+        "url": "https://www.nichd.nih.gov/health/topics/stds/more_information/resources",
+        "ko": "[번역대기] Sexually Transmitted Diseases (STDs) Resources - NICHD"
+      },
+      {
+        "orig": "What causes sexually transmitted diseases (STDs) or sexually ... - NICHD",
+        "url": "https://www.nichd.nih.gov/health/topics/stds/conditioninfo/causes",
+        "ko": "[번역대기] What causes sexually transmitted diseases (STDs) or sexually ... - NICHD"
+      },
+      {
+        "orig": "What are some types of and treatments for sexually transmitted ... - NICHD",
+        "url": "https://www.nichd.nih.gov/health/topics/stds/conditioninfo/types",
+        "ko": "[번역대기] What are some types of and treatments for sexually transmitted ... - NICHD"
+      },
+      {
+        "orig": "Eunice Kennedy Shriver National Institute of Child Health and Human ...",
+        "url": "https://www.nichd.nih.gov/health/topics/factsheets/stds",
+        "ko": "[번역대기] Eunice Kennedy Shriver National Institute of Child Health and Human ..."
+      },
+      {
+        "orig": "What are some possible causes of female infertility? - NICHD",
+        "url": "https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/causes/causes-female",
+        "ko": "[번역대기] What are some possible causes of female infertility? - NICHD"
+      },
+      {
+        "orig": "What causes Fragile X syndrome? - NICHD - Eunice Kennedy Shriver ...",
+        "url": "https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/causes",
+        "ko": "[번역대기] What causes Fragile X syndrome? - NICHD - Eunice Kennedy Shriver ..."
+      },
+      {
+        "orig": "What are the symptoms of sexually transmitted diseases (STDs) or ...",
+        "url": "https://www.nichd.nih.gov/health/topics/stds/conditioninfo/symptoms",
+        "ko": "[번역대기] What are the symptoms of sexually transmitted diseases (STDs) or ..."
+      },
+      {
+        "orig": "How do healthcare providers diagnose bacterial vaginosis (BV)?",
+        "url": "https://www.nichd.nih.gov/health/topics/bacterialvag/conditioninfo/diagnosis",
+        "ko": "[번역대기] How do healthcare providers diagnose bacterial vaginosis (BV)?"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
+        "orig": "US News & Breaking News in the US | Fox News",
+        "url": "https://www.foxnews.com/us",
+        "ko": "[번역대기] US News & Breaking News in the US | Fox News"
+      },
+      {
+        "orig": "FOX News Live | Fox News",
+        "url": "https://www.foxnews.com/shows/fox-news-live",
+        "ko": "[번역대기] FOX News Live | Fox News"
+      },
+      {
+        "orig": "Fox News Channel – Fox News",
+        "url": "https://help.foxnews.com/hc/en-us/categories/360000142474-Fox-News-Channel",
+        "ko": "[번역대기] Fox News Channel – Fox News"
+      },
+      {
+        "orig": "Fox News",
+        "url": "https://help.foxnews.com/hc/en-us",
+        "ko": "[번역대기] Fox News"
+      },
+      {
+        "orig": "My Fox Login - Sign In To Your Fox News Account",
+        "url": "https://my.foxnews.com/",
+        "ko": "[번역대기] My Fox Login - Sign In To Your Fox News Account"
+      },
+      {
+        "orig": "Watch Breaking News Live | Fox Nation",
+        "url": "https://nation.foxnews.com/breaking-news-live-nation/",
+        "ko": "[번역대기] Watch Breaking News Live | Fox Nation"
+      },
+      {
+        "orig": "Fox News Últimas noticias | Titulares de actualidad | Fotos y vídeos de ...",
+        "url": "http://noticias.foxnews.com/",
+        "ko": "[번역대기] Fox News Últimas noticias | Titulares de actualidad | Fotos y vídeos de ..."
+      },
+      {
+        "orig": "Fox Nation: Start Your Free Trial | Shows, Documentaries, & Specials",
+        "url": "https://nation.foxnews.com/",
+        "ko": "[번역대기] Fox Nation: Start Your Free Trial | Shows, Documentaries, & Specials"
+      },
+      {
+        "orig": "Noticias de EE. UU. y noticias de última hora en EE. UU. | Fox News",
+        "url": "https://noticias.foxnews.com/us",
+        "ko": "[번역대기] Noticias de EE. UU. y noticias de última hora en EE. UU. | Fox News"
+      },
+      {
+        "orig": "FOX | FOX News Radio",
+        "url": "https://radio.foxnews.com/fox/",
+        "ko": "[번역대기] FOX | FOX News Radio"
       }
     ]
   },
@@ -40,16 +220,106 @@
     "conMedia": "아사히신문 (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
+        "orig": "日本気象協会 tenki.jp / 全国の天気予報・地震・台風",
+        "url": "https://tenki.jp/",
+        "ko": "[번역대기] 日本気象協会 tenki.jp / 全国の天気予報・地震・台風"
+      },
+      {
+        "orig": "今日の天気 -",
+        "url": "https://weatherinfor.com/",
+        "ko": "[번역대기] 今日の天気 -"
+      },
+      {
+        "orig": "【ウェザーニュース】天気 - 台風・地震・防災情報｜予報精度No.1",
+        "url": "https://weathernews.jp/",
+        "ko": "[번역대기] 【ウェザーニュース】天気 - 台風・地震・防災情報｜予報精度No.1"
+      },
+      {
+        "orig": "大阪市の今日明日の天気 - 日本気象協会 tenki.jp",
+        "url": "https://tenki.jp/forecast/6/30/6200/27100/",
+        "ko": "[번역대기] 大阪市の今日明日の天気 - 日本気象協会 tenki.jp"
+      },
+      {
+        "orig": "WEATHER TODAY | 今日の天気を調べよう！お天気情報サイト",
+        "url": "https://xn--u9jw72gv9gsinwqh.jp/",
+        "ko": "[번역대기] WEATHER TODAY | 今日の天気を調べよう！お天気情報サイト"
+      },
+      {
+        "orig": "東京の天気予報(1時間・今日明日・週間) - ウェザーニュース",
+        "url": "https://weathernews.jp/onebox/tenki/tokyo/13100/",
+        "ko": "[번역대기] 東京の天気予報(1時間・今日明日・週間) - ウェザーニュース"
+      },
+      {
+        "orig": "Yahoo!天気・災害 - 天気予報 / 防災情報",
+        "url": "https://weather.yahoo.co.jp/weather/",
+        "ko": "[번역대기] Yahoo!天気・災害 - 天気予報 / 防災情報"
+      },
+      {
+        "orig": "天気（今日） | Nipponbuzz",
+        "url": "https://nipponbuzz.com/tenki/kyou/",
+        "ko": "[번역대기] 天気（今日） | Nipponbuzz"
+      },
+      {
+        "orig": "今日の天気 - 東京新聞 TOKYO Web",
+        "url": "https://www.tokyo-np.co.jp/weather",
+        "ko": "[번역대기] 今日の天気 - 東京新聞 TOKYO Web"
+      },
+      {
+        "orig": "各地、国内、世界の日別天気予報 | AccuWeather",
+        "url": "https://www.accuweather.com/ja/",
+        "ko": "[번역대기] 各地、国内、世界の日別天気予報 | AccuWeather"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
+        "orig": "天気予報が雨と言っても降らないことが多い - 週間天気予報や ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12130945747",
+        "ko": "[번역대기] 天気予報が雨と言っても降らないことが多い - 週間天気予報や ..."
+      },
+      {
+        "orig": "「晴れ」のことを、単に「天気だ」と言いますが、間違って ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1035539520",
+        "ko": "[번역대기] 「晴れ」のことを、単に「天気だ」と言いますが、間違って ..."
+      },
+      {
+        "orig": "なぜ天気予報外れて最近雨ばかりなんですか？今年は猛暑＋猛 ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12321448332",
+        "ko": "[번역대기] なぜ天気予報外れて最近雨ばかりなんですか？今年は猛暑＋猛 ..."
+      },
+      {
+        "orig": "「今日は、天気が良い」を主語・述部に分けると、「今日は ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11105391031",
+        "ko": "[번역대기] 「今日は、天気が良い」を主語・述部に分けると、「今日は ..."
+      },
+      {
+        "orig": "｢その格好 (服)で寒くない？？｣って言われた事もあるし言わ ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1476954854",
+        "ko": "[번역대기] ｢その格好 (服)で寒くない？？｣って言われた事もあるし言わ ..."
+      },
+      {
+        "orig": "ジョルテに天気予報が勝手に表示される - ＜質問＞ジョルテの ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1387600258",
+        "ko": "[번역대기] ジョルテに天気予報が勝手に表示される - ＜質問＞ジョルテの ..."
+      },
+      {
+        "orig": "英語で天気のことを言うとき”Wehad～”というのはなぜですか ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1149987866",
+        "ko": "[번역대기] 英語で天気のことを言うとき”Wehad～”というのはなぜですか ..."
+      },
+      {
+        "orig": "これ何でしょうか｡ (不穏当な表現がありますが､原文ﾏﾏです ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1496570754",
+        "ko": "[번역대기] これ何でしょうか｡ (不穏当な表現がありますが､原文ﾏﾏです ..."
+      },
+      {
+        "orig": "今日の天気はどうですか？と英語で質問する時は、 - Yahoo!知恵袋",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q119546046",
+        "ko": "[번역대기] 今日の天気はどうですか？と英語で質問する時は、 - Yahoo!知恵袋"
+      },
+      {
+        "orig": "英語について英語で､｢今日はとても良い天気だよ｣､または ...",
+        "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1458703679",
+        "ko": "[번역대기] 英語について英語で､｢今日はとても良い天気だよ｣､または ..."
       }
     ]
   },
@@ -58,16 +328,106 @@
     "conMedia": "The Guardian (진보/비판)",
     "pro": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
+        "orig": "Inn at the Market | Pike Place Market Hotel | Downtown Seattle Boutique ...",
+        "url": "https://www.innatthemarket.com/",
+        "ko": "[번역대기] Inn at the Market | Pike Place Market Hotel | Downtown Seattle Boutique ..."
+      },
+      {
+        "orig": "Downtown Seattle Hotel - Inn at the Market",
+        "url": "https://www.innatthemarket.com/pike-place-market-hotel/",
+        "ko": "[번역대기] Downtown Seattle Hotel - Inn at the Market"
+      },
+      {
+        "orig": "INN AT THE MARKET - Recent 2026 Reviews - Tripadvisor",
+        "url": "https://www.tripadvisor.co.uk/Hotel_Review-g60878-d100507-Reviews-Inn_at_the_Market-Seattle_Washington.html",
+        "ko": "[번역대기] INN AT THE MARKET - Recent 2026 Reviews - Tripadvisor"
+      },
+      {
+        "orig": "Inn at the Market, Seattle (updated prices 2027) - Booking.com",
+        "url": "https://www.booking.com/hotel/us/inn-at-the-market.html",
+        "ko": "[번역대기] Inn at the Market, Seattle (updated prices 2027) - Booking.com"
+      },
+      {
+        "orig": "INN AT THE MARKET SEATTLE | 4⋆ Inn Near Seattle Great Wheel",
+        "url": "https://atthemarketinn.hotelseattle.net/en/",
+        "ko": "[번역대기] INN AT THE MARKET SEATTLE | 4⋆ Inn Near Seattle Great Wheel"
+      },
+      {
+        "orig": "INN AT THE MARKET - Updated 2026 Hotel Reviews (Seattle, WA) - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Hotel_Review-g60878-d100507-Reviews-Inn_at_the_Market-Seattle_Washington.html",
+        "ko": "[번역대기] INN AT THE MARKET - Updated 2026 Hotel Reviews (Seattle, WA) - Tripadvisor"
+      },
+      {
+        "orig": "Inn at the Market, Seattle (updated prices 2027) - Booking.com",
+        "url": "https://www.booking.com/hotel/us/inn-at-the-market.en-gb.html",
+        "ko": "[번역대기] Inn at the Market, Seattle (updated prices 2027) - Booking.com"
+      },
+      {
+        "orig": "Inn at the Market in Seattle, Washington, United States - Airbnb",
+        "url": "https://www.airbnb.com/rooms/1818235637079664131",
+        "ko": "[번역대기] Inn at the Market in Seattle, Washington, United States - Airbnb"
+      },
+      {
+        "orig": "4 star Hotel - Inn At The Market Seattle 2026 Room Prices, Reviews and ...",
+        "url": "https://1seattlehotels.com/inn-at-the-market-seattle/",
+        "ko": "[번역대기] 4 star Hotel - Inn At The Market Seattle 2026 Room Prices, Reviews and ..."
+      },
+      {
+        "orig": "Inn at the Market - AARP Travel Center",
+        "url": "https://www.expedia-aarp.com/Seattle-Hotels-Inn-At-The-Market.h36514.Hotel-Information",
+        "ko": "[번역대기] Inn at the Market - AARP Travel Center"
       }
     ],
     "con": [
       {
-        "orig": "수집 오류: syntax error: line 1, column 0",
-        "url": "#",
-        "ko": "[번역대기] 수집 오류: syntax error: line 1, column 0"
+        "orig": "France - Wikipedia",
+        "url": "https://en.m.wikipedia.org/wiki/France",
+        "ko": "[번역대기] France - Wikipedia"
+      },
+      {
+        "orig": "France — Wikipédia",
+        "url": "https://fr.m.wikipedia.org/wiki/France",
+        "ko": "[번역대기] France — Wikipédia"
+      },
+      {
+        "orig": "France | History, Maps, Flag, Population, Cities, Capital, & Facts ...",
+        "url": "https://www.britannica.com/place/France",
+        "ko": "[번역대기] France | History, Maps, Flag, Population, Cities, Capital, & Facts ..."
+      },
+      {
+        "orig": "France - Worldometer",
+        "url": "https://www.worldometers.info/countries/france/",
+        "ko": "[번역대기] France - Worldometer"
+      },
+      {
+        "orig": "France.fr : Explore France and its wonders - Explore France",
+        "url": "https://www.france.fr/en/",
+        "ko": "[번역대기] France.fr : Explore France and its wonders - Explore France"
+      },
+      {
+        "orig": "France 24 - International breaking news, top stories and headlines",
+        "url": "https://www.france24.com/en/",
+        "ko": "[번역대기] France 24 - International breaking news, top stories and headlines"
+      },
+      {
+        "orig": "History of France - Wikipedia",
+        "url": "https://en.m.wikipedia.org/wiki/History_of_France",
+        "ko": "[번역대기] History of France - Wikipedia"
+      },
+      {
+        "orig": "What’s Behind the Protests and Riots in France, and What Comes Next",
+        "url": "https://www.cfr.org/articles/whats-behind-the-protests-and-riots-in-france-and-what-comes-next",
+        "ko": "[번역대기] What’s Behind the Protests and Riots in France, and What Comes Next"
+      },
+      {
+        "orig": "Fun and interesting facts about France - BBC Bitesize",
+        "url": "https://www.bbc.co.uk/bitesize/articles/zp36rmn",
+        "ko": "[번역대기] Fun and interesting facts about France - BBC Bitesize"
+      },
+      {
+        "orig": "France - Simple English Wikipedia, the free encyclopedia",
+        "url": "https://simple.m.wikipedia.org/wiki/France",
+        "ko": "[번역대기] France - Simple English Wikipedia, the free encyclopedia"
       }
     ]
   },
