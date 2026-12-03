@@ -3,49 +3,51 @@ from google import genai
 
 MEDIA_SOURCES = {
     "대한민국": {
-        "proMedia": "연합뉴스 (주류/공영)", "proDomain": "yna.co.kr", "lang": "ko", "gl": "KR",
+        "proMedia": "연합뉴스 (주류/공영)", "proDomain": "yna.co.kr", "mkt": "ko-KR",
         "conMedia": "한겨레 (진보/비판)", "conDomain": "hani.co.kr"
     },
     "미국": {
-        "proMedia": "NYT (진보/주류)", "proDomain": "nytimes.com", "lang": "en", "gl": "US",
+        "proMedia": "NYT (진보/주류)", "proDomain": "nytimes.com", "mkt": "en-US",
         "conMedia": "Fox News (보수/반대)", "conDomain": "foxnews.com"
     },
     "일본": {
-        "proMedia": "NHK (공영)", "proDomain": "nhk.or.jp", "lang": "ja", "gl": "JP",
+        "proMedia": "NHK (공영)", "proDomain": "nhk.or.jp", "mkt": "ja-JP",
         "conMedia": "아사히신문 (진보/비판)", "conDomain": "asahi.com"
     },
     "영국": {
-        "proMedia": "BBC (공영)", "proDomain": "bbc.com", "lang": "en", "gl": "GB",
+        "proMedia": "BBC (공영)", "proDomain": "bbc.com", "mkt": "en-GB",
         "conMedia": "The Guardian (진보/비판)", "conDomain": "theguardian.com"
     },
     "중국": {
-        "proMedia": "인민망 (관영)", "proDomain": "people.com.cn", "lang": "zh-CN", "gl": "CN",
+        "proMedia": "인민망 (관영)", "proDomain": "people.com.cn", "mkt": "zh-CN",
         "conMedia": "자유아시아방송 (RFA 중문)", "conDomain": "rfa.org/mandarin"
     }
 }
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
-def get_google_news_rss(domain, lang, gl, limit=10):
-    url = "https://google.com"
+def get_bing_news_rss(domain, mkt, limit=10):
+    url = "https://bing.com"
     params = {
         "q": f"site:{domain}",
-        "hl": lang,
-        "gl": gl,
-        "ceid": f"{gl}:{lang}"
+        "format": "rss",
+        "mkt": mkt
     }
-    headers = {"User-Agent": "Mozilla/5.0"}
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
     try:
         res = requests.get(url, params=params, headers=headers, timeout=15)
         res.raise_for_status()
         root = ET.fromstring(res.content)
         items = []
         for item in root.findall('.//item')[:limit]:
-            raw_title = item.find('title').text if item.find('title') is not None else ""
-            title = raw_title.rsplit(' - ', 1)[0].strip()
-            link = item.find('link').text if item.find('link') is not None else ""
-            if title and link:
-                items.append({"orig": title, "url": link.strip()})
+            title_el = item.find('title')
+            link_el = item.find('link')
+            if title_el is not None and title_el.text and link_el is not None and link_el.text:
+                items.append({"orig": title_el.text.strip(), "url": link_el.text.strip()})
+        if not items:
+            return [{"orig": f"검색된 기사가 없습니다 ({domain})", "url": "#"}]
         return items
     except Exception as e:
         return [{"orig": f"수집 오류: {str(e)}", "url": "#"}]
@@ -83,8 +85,8 @@ def translate_country_news(pro_items, con_items, country):
 
 result = {}
 for country, info in MEDIA_SOURCES.items():
-    pro_raw = get_google_news_rss(info["proDomain"], info["lang"], info["gl"])
-    con_raw = get_google_news_rss(info["conDomain"], info["lang"], info["gl"])
+    pro_raw = get_bing_news_rss(info["proDomain"], info["mkt"])
+    con_raw = get_bing_news_rss(info["conDomain"], info["mkt"])
     pro_done, con_done = translate_country_news(pro_raw, con_raw, country)
     result[country] = {
         "proMedia": info["proMedia"],
