@@ -11,9 +11,9 @@
     ],
     "con": [
       {
-        "orig": "기사 없음",
+        "orig": "오류: not well-formed (invalid token): line 26, column 1718",
         "url": "#",
-        "ko": "기사 없음"
+        "ko": "오류: not well-formed (invalid token): line 26, column 1718"
       }
     ]
   },
@@ -29,9 +29,9 @@
     ],
     "con": [
       {
-        "orig": "오류: not well-formed (invalid token): line 4, column 293",
+        "orig": "오류: not well-formed (invalid token): line 4, column 295",
         "url": "#",
-        "ko": "[번역대기] 오류: not well-formed (invalid token): line 4, column 293"
+        "ko": "[번역대기] 오류: not well-formed (invalid token): line 4, column 295"
       }
     ]
   },
