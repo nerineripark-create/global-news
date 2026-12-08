@@ -29,9 +29,9 @@
     ],
     "con": [
       {
-        "orig": "오류: not well-formed (invalid token): line 4, column 311",
+        "orig": "오류: not well-formed (invalid token): line 4, column 301",
         "url": "#",
-        "ko": "[번역대기] 오류: not well-formed (invalid token): line 4, column 311"
+        "ko": "[번역대기] 오류: not well-formed (invalid token): line 4, column 301"
       }
     ]
   },
