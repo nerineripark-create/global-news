@@ -29,9 +29,9 @@
     ],
     "con": [
       {
-        "orig": "오류: not well-formed (invalid token): line 4, column 291",
+        "orig": "오류: not well-formed (invalid token): line 4, column 297",
         "url": "#",
-        "ko": "[번역대기] 오류: not well-formed (invalid token): line 4, column 291"
+        "ko": "[번역대기] 오류: not well-formed (invalid token): line 4, column 297"
       }
     ]
   },
@@ -76,9 +76,9 @@
     "conMedia": "RFA 자유아시아방송",
     "pro": [
       {
-        "orig": "오류: not well-formed (invalid token): line 11, column 35",
+        "orig": "오류: not well-formed (invalid token): line 10, column 39",
         "url": "#",
-        "ko": "[번역대기] 오류: not well-formed (invalid token): line 11, column 35"
+        "ko": "[번역대기] 오류: not well-formed (invalid token): line 10, column 39"
       }
     ],
     "con": [
