@@ -11,9 +11,9 @@
     ],
     "con": [
       {
-        "orig": "기사 없음",
+        "orig": "오류: mismatched tag: line 19, column 6200",
         "url": "#",
-        "ko": "기사 없음"
+        "ko": "오류: mismatched tag: line 19, column 6200"
       }
     ]
   },
@@ -76,9 +76,9 @@
     "conMedia": "RFA 자유아시아방송",
     "pro": [
       {
-        "orig": "오류: not well-formed (invalid token): line 10, column 39",
+        "orig": "오류: not well-formed (invalid token): line 11, column 35",
         "url": "#",
-        "ko": "[번역대기] 오류: not well-formed (invalid token): line 10, column 39"
+        "ko": "[번역대기] 오류: not well-formed (invalid token): line 11, column 35"
       }
     ],
     "con": [
